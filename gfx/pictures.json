@@ -1,0 +1,1130 @@
+{
+ "regions": [
+  {
+   "name": "orig",
+   "page": 48,
+   "first": "0x6000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 34560,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 39424,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 44288,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 49152,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 54016,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 58880,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 63744,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 68608,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 73472,
+     "length": 4096
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "sprites",
+   "region": "orig",
+   "page": 54,
+   "pages": 3,
+   "pictures": [
+    "bub",
+    "walker",
+    "thrower",
+    "flyer",
+    "whale",
+    "hopper",
+    "drunk",
+    "wizard",
+    "invader",
+    "dead",
+    "skull",
+    "shot",
+    "big"
+   ]
+  },
+  {
+   "name": "scenery",
+   "region": "orig",
+   "page": 57,
+   "pages": 1,
+   "pictures": [
+    "item",
+    "wall"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "name": "sprites",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "common",
+   "first": 0,
+   "count": 160
+  },
+  {
+   "name": "wall",
+   "first": 160,
+   "count": 8
+  }
+ ],
+ "pictures": [
+  {
+   "id": "bub/stand_r1",
+   "region": "orig",
+   "address": "0xD7C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/stand_l1",
+   "region": "orig",
+   "address": "0xD920",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/breath_r",
+   "region": "orig",
+   "address": "0xDA80",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/breath_l",
+   "region": "orig",
+   "address": "0xDBE0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/open_r",
+   "region": "orig",
+   "address": "0xDD40",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/open_l",
+   "region": "orig",
+   "address": "0xDEA0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/stand_r2",
+   "region": "orig",
+   "address": "0xD7C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/stand_l2",
+   "region": "orig",
+   "address": "0xD920",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/dies1",
+   "region": "orig",
+   "address": "0xC6C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "bub/dies2",
+   "region": "orig",
+   "address": "0xD300",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "walker/r1",
+   "region": "orig",
+   "address": "0xE080",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "walker/r2",
+   "region": "orig",
+   "address": "0xE080",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "walker/l1",
+   "region": "orig",
+   "address": "0xC100",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "walker/l2",
+   "region": "orig",
+   "address": "0xC100",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "thrower/r1",
+   "region": "orig",
+   "address": "0xD040",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "thrower/r2",
+   "region": "orig",
+   "address": "0xD040",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "thrower/l1",
+   "region": "orig",
+   "address": "0xD1A0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "thrower/l2",
+   "region": "orig",
+   "address": "0xD1A0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "flyer/r1",
+   "region": "orig",
+   "address": "0xCD80",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "flyer/r2",
+   "region": "orig",
+   "address": "0xCD80",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "flyer/l1",
+   "region": "orig",
+   "address": "0xCEE0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "flyer/l2",
+   "region": "orig",
+   "address": "0xCEE0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "whale/1",
+   "region": "orig",
+   "address": "0xC260",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "whale/2",
+   "region": "orig",
+   "address": "0xC260",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "whale/3",
+   "region": "orig",
+   "address": "0xC260",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "whale/4",
+   "region": "orig",
+   "address": "0xC260",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "hopper/r1",
+   "region": "orig",
+   "address": "0xC3C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "hopper/r2",
+   "region": "orig",
+   "address": "0xC3C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "hopper/l1",
+   "region": "orig",
+   "address": "0xC520",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "hopper/l2",
+   "region": "orig",
+   "address": "0xC520",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "drunk/r1",
+   "region": "orig",
+   "address": "0xCAC0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "drunk/r2",
+   "region": "orig",
+   "address": "0xCAC0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "drunk/l1",
+   "region": "orig",
+   "address": "0xCC20",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "drunk/l2",
+   "region": "orig",
+   "address": "0xCC20",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "wizard/r1",
+   "region": "orig",
+   "address": "0xD500",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "wizard/r2",
+   "region": "orig",
+   "address": "0xD500",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "wizard/l1",
+   "region": "orig",
+   "address": "0xD660",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "wizard/l2",
+   "region": "orig",
+   "address": "0xD660",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "invader/1",
+   "region": "orig",
+   "address": "0xC680",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "invader/2",
+   "region": "orig",
+   "address": "0xC680",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "dead/1",
+   "region": "orig",
+   "address": "0xC700",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "dead/2",
+   "region": "orig",
+   "address": "0xD340",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "dead/3",
+   "region": "orig",
+   "address": "0xD360",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "skull/1",
+   "region": "orig",
+   "address": "0xFF50",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "skull/2",
+   "region": "orig",
+   "address": "0xFF50",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ],
+   "masked": true
+  },
+  {
+   "id": "shot/stone1",
+   "region": "orig",
+   "address": "0xE500",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/stone2",
+   "region": "orig",
+   "address": "0xE520",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/fire_l1",
+   "region": "orig",
+   "address": "0xE540",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/fire_l2",
+   "region": "orig",
+   "address": "0xE560",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/fire_r1",
+   "region": "orig",
+   "address": "0xE580",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/fire_r2",
+   "region": "orig",
+   "address": "0xE5A0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/bottle1",
+   "region": "orig",
+   "address": "0xE5C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/bottle2",
+   "region": "orig",
+   "address": "0xE5E0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/bottle3",
+   "region": "orig",
+   "address": "0xE600",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/bottle4",
+   "region": "orig",
+   "address": "0xE620",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/beam1",
+   "region": "orig",
+   "address": "0xE640",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/beam2",
+   "region": "orig",
+   "address": "0xE660",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/bolt1",
+   "region": "orig",
+   "address": "0xA37D",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "shot/bolt2",
+   "region": "orig",
+   "address": "0xA37D",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "big/boss",
+   "region": "orig",
+   "address": "0xFE02",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 32,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "big/diamond",
+   "region": "orig",
+   "address": "0xE000",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 32,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "big/fruit",
+   "region": "orig",
+   "address": "0xC080",
+   "kind": "bitmap",
+   "width_bytes": 4,
+   "height": 32,
+   "sets": [
+    "sprites"
+   ]
+  },
+  {
+   "id": "item/00",
+   "region": "orig",
+   "address": "0xE200",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/01",
+   "region": "orig",
+   "address": "0xE220",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/02",
+   "region": "orig",
+   "address": "0xE240",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/03",
+   "region": "orig",
+   "address": "0xE260",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/04",
+   "region": "orig",
+   "address": "0xE280",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/05",
+   "region": "orig",
+   "address": "0xE2A0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/06",
+   "region": "orig",
+   "address": "0xE2C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/07",
+   "region": "orig",
+   "address": "0xE2E0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/08",
+   "region": "orig",
+   "address": "0xE300",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/09",
+   "region": "orig",
+   "address": "0xE320",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/10",
+   "region": "orig",
+   "address": "0xE340",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/11",
+   "region": "orig",
+   "address": "0xE360",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/12",
+   "region": "orig",
+   "address": "0xE380",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/13",
+   "region": "orig",
+   "address": "0xE3A0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/14",
+   "region": "orig",
+   "address": "0xE3C0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/15",
+   "region": "orig",
+   "address": "0xE3E0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/16",
+   "region": "orig",
+   "address": "0xE400",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/17",
+   "region": "orig",
+   "address": "0xE420",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/18",
+   "region": "orig",
+   "address": "0xE440",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/19",
+   "region": "orig",
+   "address": "0xE460",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/20",
+   "region": "orig",
+   "address": "0xE480",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "item/21",
+   "region": "orig",
+   "address": "0xE4A0",
+   "kind": "bitmap",
+   "width_bytes": 2,
+   "height": 16,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "wall/0",
+   "region": "orig",
+   "address": "0xE680",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "wall"
+   ]
+  },
+  {
+   "id": "wall/1",
+   "region": "orig",
+   "address": "0xE688",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "wall"
+   ]
+  },
+  {
+   "id": "wall/2",
+   "region": "orig",
+   "address": "0xE690",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "wall"
+   ]
+  },
+  {
+   "id": "wall/3",
+   "region": "orig",
+   "address": "0xE698",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "wall"
+   ]
+  },
+  {
+   "id": "wall/4",
+   "region": "orig",
+   "address": "0xE6A0",
+   "kind": "bitmap",
+   "width_bytes": 1,
+   "height": 8,
+   "sets": [
+    "wall"
+   ]
+  }
+ ],
+ "data": []
+}

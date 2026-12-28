@@ -1,0 +1,8 @@
+view.c
+moves.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_4bpp_pattern_upload.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_transparency_set.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+../../lib/gitinit2gameshit/src/palette/sp_pal_8bit_fill.c
+../../lib/gitinit2gameshit/src/tilemap/sp_tmap_clip_set.c

@@ -1,0 +1,102 @@
+# banks.mk: written by sp.py. Do not edit it by hand; run sp.py to change it.
+
+# The bank rules use the file list code of the Makefile that sp.py new writes.
+ifndef sp_lst_srcs
+$(error banks.mk needs the Makefile of framework 0.2.0 or later. Run tools/sp_upgrade.py of the framework in this folder)
+endif
+
+SP_TYPE := nex
+SP_LIB := lib/gitinit2gameshit
+SP_BANK_NAMES := rules view round
+SP_BANK_rules := 16
+SP_BANK_view := 17
+SP_BANK_round := 18
+SP_PAGE_NAMES := boot disk tune own
+SP_PAGE_boot := 40
+SP_PAGE_disk := 41
+SP_PAGE_tune := 31
+SP_PAGE_own := 43
+
+# Each page is linked at 0xC000, where sp_far8 runs it.
+SP_PRAGMAS := -pragma-define:CRT_ORG_BANK_15_H=0xC000 -pragma-define:CRT_ORG_BANK_20_L=0xC000 -pragma-define:CRT_ORG_BANK_20_H=0xC000 -pragma-define:CRT_ORG_BANK_21_H=0xC000
+
+# Output settings for the bank rules; the Makefile sets them (make V=1 prints full commands).
+Q ?= @
+SAY ?= @echo
+
+# Data files placed by sp.py asset add: a change to one compiles its list again.
+SP_ASSETS_main := 
+SP_ASSETS_rules := 
+SP_ASSETS_view := 
+SP_ASSETS_round := 
+SP_ASSETS_boot := 
+SP_ASSETS_disk := 
+SP_ASSETS_tune := 
+SP_ASSETS_own := src/art/bubbles.bin src/art/tiles.bin src/art/tilepal.bin
+
+# A bank is compiled only when its list has a file that main memory does not.
+# SP_SRCS_NAME is set in the Makefile, after it includes banks.mk.
+SP_BANK_OBJS =
+
+# Bank rules: 16K bank 16, at 0xC000 when mapped.
+SP_BANK_OBJS += $(if $(strip $(SP_SRCS_rules)),$(TMP_DIR)/bank_rules.o)
+$(TMP_DIR)/bank_rules.o: $(call sp_lst_files,src/rules/rules.lst) $(SP_ASSETS_rules) $(DEPS) | dirs
+	$(SAY) "  CC    bank rules (src/rules/rules.lst)"
+	$(Q)$(CC) $(CFLAGS) -c \
+		--codesegBANK_16 --constsegBANK_16 \
+		--datasegBANK_16 --bsssegBANK_16 \
+		$(SP_SRCS_rules) -o$@
+
+# Bank view: 16K bank 17, at 0xC000 when mapped.
+SP_BANK_OBJS += $(if $(strip $(SP_SRCS_view)),$(TMP_DIR)/bank_view.o)
+$(TMP_DIR)/bank_view.o: $(call sp_lst_files,src/view/view.lst) $(SP_ASSETS_view) $(DEPS) | dirs
+	$(SAY) "  CC    bank view (src/view/view.lst)"
+	$(Q)$(CC) $(CFLAGS) -c \
+		--codesegBANK_17 --constsegBANK_17 \
+		--datasegBANK_17 --bsssegBANK_17 \
+		$(SP_SRCS_view) -o$@
+
+# Bank round: 16K bank 18, at 0xC000 when mapped.
+SP_BANK_OBJS += $(if $(strip $(SP_SRCS_round)),$(TMP_DIR)/bank_round.o)
+$(TMP_DIR)/bank_round.o: $(call sp_lst_files,src/round/round.lst) $(SP_ASSETS_round) $(DEPS) | dirs
+	$(SAY) "  CC    bank round (src/round/round.lst)"
+	$(Q)$(CC) $(CFLAGS) -c \
+		--codesegBANK_18 --constsegBANK_18 \
+		--datasegBANK_18 --bsssegBANK_18 \
+		$(SP_SRCS_round) -o$@
+
+# Page boot: 8K page 40 (first half of 16K bank 20), at 0xC000 to 0xDFFF when mapped.
+SP_BANK_OBJS += $(if $(strip $(SP_SRCS_boot)),$(TMP_DIR)/page_boot.o)
+$(TMP_DIR)/page_boot.o: $(call sp_lst_files,src/boot/boot.lst) $(SP_ASSETS_boot) $(DEPS) | dirs
+	$(SAY) "  CC    page boot (src/boot/boot.lst)"
+	$(Q)$(CC) $(CFLAGS) -c \
+		--codesegBANK_20_L --constsegBANK_20_L \
+		--datasegBANK_20_L --bsssegBANK_20_L \
+		$(SP_SRCS_boot) -o$@
+
+# Page disk: 8K page 41 (second half of 16K bank 20), at 0xC000 to 0xDFFF when mapped.
+SP_BANK_OBJS += $(if $(strip $(SP_SRCS_disk)),$(TMP_DIR)/page_disk.o)
+$(TMP_DIR)/page_disk.o: $(call sp_lst_files,src/disk/disk.lst) $(SP_ASSETS_disk) $(DEPS) | dirs
+	$(SAY) "  CC    page disk (src/disk/disk.lst)"
+	$(Q)$(CC) $(CFLAGS) -c \
+		--codesegBANK_20_H --constsegBANK_20_H \
+		--datasegBANK_20_H --bsssegBANK_20_H \
+		$(SP_SRCS_disk) -o$@
+
+# Page tune: 8K page 31 (second half of 16K bank 15), at 0xC000 to 0xDFFF when mapped.
+SP_BANK_OBJS += $(if $(strip $(SP_SRCS_tune)),$(TMP_DIR)/page_tune.o)
+$(TMP_DIR)/page_tune.o: $(call sp_lst_files,src/tune/tune.lst) $(SP_ASSETS_tune) $(DEPS) | dirs
+	$(SAY) "  CC    page tune (src/tune/tune.lst)"
+	$(Q)$(CC) $(CFLAGS) -c \
+		--codesegBANK_15_H --constsegBANK_15_H \
+		--datasegBANK_15_H --bsssegBANK_15_H \
+		$(SP_SRCS_tune) -o$@
+
+# Page own: 8K page 43 (second half of 16K bank 21), at 0xC000 to 0xDFFF when mapped.
+SP_BANK_OBJS += $(if $(strip $(SP_SRCS_own)),$(TMP_DIR)/page_own.o)
+$(TMP_DIR)/page_own.o: $(call sp_lst_files,src/own/own.lst) $(SP_ASSETS_own) $(DEPS) | dirs
+	$(SAY) "  CC    page own (src/own/own.lst)"
+	$(Q)$(CC) $(CFLAGS) -c \
+		--codesegBANK_21_H --constsegBANK_21_H \
+		--datasegBANK_21_H --bsssegBANK_21_H \
+		$(SP_SRCS_own) -o$@

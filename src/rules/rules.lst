@@ -1,0 +1,7 @@
+player.c
+monster.c
+bubble.c
+item.c
+shot.c
+effect.c
+pass.c
