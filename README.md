@@ -6,6 +6,16 @@ The ZX Spectrum's Bubble Bobble of 1987, by Software Creations for Firebird, as 
 
 Blow bubbles at the monsters, then burst the bubbles with the monsters in them. Lightning, water and fire come in bubbles too. The letters E X T E N D give a life. Super Drunk waits in round 80.
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Bubble Bobble Enhancer](https://spun.nextbestnetwork.com/catalogue/rlcmm1). On a Next with SPUN:
+
+```
+.spun get rlcmm1
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/rlcmm1/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/bubble_bobble](https://www.stalepixels.com/dev/spooge/bubble_bobble/).
+
 ## What you need
 
 - A ZX Spectrum Next.
